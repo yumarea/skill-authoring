@@ -1,0 +1,39 @@
+{
+  "name": "skill-authoring",
+  "version": "0.1.0",
+  "description": "An Agent Skill for authoring, splitting, and quality-auditing composable repository Skills.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yumarea/skill-authoring.git"
+  },
+  "homepage": "https://github.com/yumarea/skill-authoring#readme",
+  "bugs": {
+    "url": "https://github.com/yumarea/skill-authoring/issues"
+  },
+  "keywords": [
+    "agent-skills",
+    "skill-authoring",
+    "quality-audit",
+    "codex",
+    "claude-code",
+    "cursor"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "LICENSE",
+    "README.md",
+    "SKILL.md",
+    "assets/implementation-skill-template.md",
+    "assets/skill-audit-checklist.json",
+    "assets/workflow-skill-template.md",
+    "references/aicg.md",
+    "references/workflow.md"
+  ]
+}

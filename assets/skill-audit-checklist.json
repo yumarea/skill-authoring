@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "profiles": {
+    "baseRequiredSections": [
+      "When to use",
+      "When not to use",
+      "Required invariants",
+      "Decision flow",
+      "Exceptions and escalation",
+      "Verification matrix",
+      "Project evidence boundary",
+      "Sources"
+    ],
+    "implementation": {
+      "additionalSections": [
+        "Correct implementation shape",
+        "Incorrect implementation shape"
+      ],
+      "rules": [
+        "Each implementation shape must contain exactly one non-trivial fenced code block (>= 4 lines).",
+        "No TODO/FIXME or unfilled placeholder tokens in prose around examples.",
+        "Correct implementation shape must show real code constructs, not a bare file list."
+      ]
+    },
+    "workflow": {
+      "additionalSections": [],
+      "rules": [
+        "Decision flow must contain at least 3 numbered steps.",
+        "Each step must name an executable action, an observable output, and an advance condition."
+      ]
+    }
+  },
+  "hygieneRules": [
+    "YAML frontmatter requires kebab-case `name` and concrete `description` (>= 24 chars).",
+    "Ban volatile `file:line` references; cite `path` + `symbol` instead.",
+    "Ban inline 64-hex SHA-256 digests in Skill prose.",
+    "Verification matrix must be a Markdown table naming commands or marking items `not yet verified`."
+  ]
+}
