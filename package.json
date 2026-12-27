@@ -1,7 +1,7 @@
 {
   "name": "skill-authoring",
-  "version": "0.1.0",
-  "description": "An Agent Skill for authoring, splitting, and quality-auditing composable repository Skills.",
+  "version": "0.1.1",
+  "description": "An Agent Skill for writing, splitting and reviewing SKILL.md files so assistants know when to use a skill and how to verify the result.",
   "type": "module",
   "license": "Apache-2.0",
   "repository": {
@@ -18,7 +18,14 @@
     "quality-audit",
     "codex",
     "claude-code",
-    "cursor"
+    "cursor",
+    "aicg",
+    "skill-md",
+    "ai-agents",
+    "context-management",
+    "progressive-disclosure",
+    "templates",
+    "documentation"
   ],
   "engines": {
     "node": ">=22"
